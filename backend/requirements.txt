@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pandas
+openpyxl
+pydantic
+google-auth-oauthlib
+google-api-python-client
+python-dotenv

@@ -1,0 +1,30 @@
+# Python
+.venv/
+venv/
+backend/venv/
+__pycache__/
+
+# Database
+*.db
+backend/*.db
+
+# Secrets
+.env
+credentials.json
+token.json
+backend/credentials.json
+backend/token.json
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Build
+dist/
+build/
+
+# IDE
+.vscode/
+
+# Logs
+*.log
